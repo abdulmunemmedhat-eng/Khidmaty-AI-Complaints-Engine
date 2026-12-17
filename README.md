@@ -3,6 +3,9 @@
 **Developed by:** Abdulmunem Medhat  
 **Role:** AI & NLP Engineer  
 
+## Live Demo
+The service is deployed and running on Azure App Service. The interactive API docs (Swagger UI) list every endpoint, its request schema and a "Try it out" console, so the accuracy and latency numbers below can be checked against the live API: https://khidmaty-v10-test-2026-f6ehf8b2cyc9hybk.austriaeast-01.azurewebsites.net/docs
+
 ## Overview
 An end-to-end production NLP and Speech-to-Text microservice built to automate citizen complaint classification, priority scoring, emergency detection, semantic duplicate merging, and Egyptian Arabic voice transcription.
 
