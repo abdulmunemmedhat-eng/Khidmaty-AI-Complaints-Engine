@@ -1,0 +1,6 @@
+# Only needed to rebuild reports/khidmaty_v10_report.pdf (python tools/build_report.py).
+# Not part of requirements.txt: the service never imports these.
+arabic-reshaper==3.1.0
+pillow==13.0.0
+python-bidi==0.6.12
+reportlab==5.1.3

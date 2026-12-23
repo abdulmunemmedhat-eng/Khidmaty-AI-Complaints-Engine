@@ -1,0 +1,1190 @@
+{
+  "generated_at": "2026-12-09 02:48:17",
+  "dataset": "khidmaty_dataset_v4_colloquial_augmented.xlsx",
+  "train_rows": 2310,
+  "train_rows_original": 2097,
+  "train_rows_augmented": 213,
+  "test_rows": 216,
+  "category_balance": {
+    "Road Damage": 393,
+    "Open Drains": 392,
+    "Water Leakage": 390,
+    "Garbage Overflow": 384,
+    "Traffic Signals": 376,
+    "Street Lighting": 375
+  },
+  "priority_balance": {
+    "Medium": 988,
+    "Low": 678,
+    "High": 644
+  },
+  "leakage": {
+    "exact_overlap": 0,
+    "normalized_overlap": 0
+  },
+  "category": {
+    "task": "category",
+    "candidates": {
+      "tfidf_logreg": {
+        "cv_macro_f1": 0.9643,
+        "cv_accuracy": 0.9641,
+        "seconds": 2.9
+      },
+      "tfidf_linsvc_calibrated": {
+        "cv_macro_f1": 0.964,
+        "cv_accuracy": 0.9636,
+        "seconds": 2.9
+      },
+      "char_logreg": {
+        "cv_macro_f1": 0.966,
+        "cv_accuracy": 0.9658,
+        "seconds": 3.0
+      },
+      "tfidf_logreg_plain": {
+        "cv_macro_f1": 0.9626,
+        "cv_accuracy": 0.9623,
+        "seconds": 2.7
+      }
+    },
+    "selected": "char_logreg",
+    "trained_rows": 2310,
+    "template_groups": 1622,
+    "heldout_rows": 216,
+    "accuracy": 0.9491,
+    "macro_f1": 0.9496,
+    "per_class": {
+      "Garbage Overflow": {
+        "precision": 1.0,
+        "recall": 0.9444,
+        "f1-score": 0.9714,
+        "support": 36.0
+      },
+      "Open Drains": {
+        "precision": 0.9722,
+        "recall": 0.9722,
+        "f1-score": 0.9722,
+        "support": 36.0
+      },
+      "Road Damage": {
+        "precision": 0.85,
+        "recall": 0.9444,
+        "f1-score": 0.8947,
+        "support": 36.0
+      },
+      "Street Lighting": {
+        "precision": 0.9459,
+        "recall": 0.9722,
+        "f1-score": 0.9589,
+        "support": 36.0
+      },
+      "Traffic Signals": {
+        "precision": 1.0,
+        "recall": 0.9722,
+        "f1-score": 0.9859,
+        "support": 36.0
+      },
+      "Water Leakage": {
+        "precision": 0.9412,
+        "recall": 0.8889,
+        "f1-score": 0.9143,
+        "support": 36.0
+      },
+      "macro avg": {
+        "precision": 0.9516,
+        "recall": 0.9491,
+        "f1-score": 0.9496,
+        "support": 216.0
+      },
+      "weighted avg": {
+        "precision": 0.9516,
+        "recall": 0.9491,
+        "f1-score": 0.9496,
+        "support": 216.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        34,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        35,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        34,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        35,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        35,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        1,
+        0,
+        32
+      ]
+    ],
+    "classes": [
+      "Garbage Overflow",
+      "Open Drains",
+      "Road Damage",
+      "Street Lighting",
+      "Traffic Signals",
+      "Water Leakage"
+    ],
+    "temperature": 0.4965,
+    "ece_before_calibration": 0.1827,
+    "ece_after_calibration": 0.0411,
+    "calibration_table": [
+      {
+        "bin": "0.3-0.4",
+        "n": 3,
+        "mean_confidence": 0.389,
+        "accuracy": 1.0
+      },
+      {
+        "bin": "0.4-0.5",
+        "n": 9,
+        "mean_confidence": 0.443,
+        "accuracy": 0.667
+      },
+      {
+        "bin": "0.5-0.6",
+        "n": 9,
+        "mean_confidence": 0.538,
+        "accuracy": 0.667
+      },
+      {
+        "bin": "0.6-0.7",
+        "n": 9,
+        "mean_confidence": 0.659,
+        "accuracy": 0.778
+      },
+      {
+        "bin": "0.7-0.8",
+        "n": 9,
+        "mean_confidence": 0.763,
+        "accuracy": 1.0
+      },
+      {
+        "bin": "0.8-0.9",
+        "n": 10,
+        "mean_confidence": 0.857,
+        "accuracy": 0.9
+      },
+      {
+        "bin": "0.9-1.0",
+        "n": 167,
+        "mean_confidence": 0.987,
+        "accuracy": 0.988
+      }
+    ]
+  },
+  "priority": {
+    "task": "priority",
+    "candidates": {
+      "tfidf_logreg": {
+        "cv_macro_f1": 0.73,
+        "cv_accuracy": 0.7255,
+        "seconds": 2.7
+      },
+      "tfidf_linsvc_calibrated": {
+        "cv_macro_f1": 0.7493,
+        "cv_accuracy": 0.7481,
+        "seconds": 2.5
+      },
+      "char_logreg": {
+        "cv_macro_f1": 0.7433,
+        "cv_accuracy": 0.7394,
+        "seconds": 2.7
+      },
+      "tfidf_logreg_plain": {
+        "cv_macro_f1": 0.7383,
+        "cv_accuracy": 0.739,
+        "seconds": 2.1
+      }
+    },
+    "selected": "tfidf_linsvc_calibrated",
+    "trained_rows": 2310,
+    "template_groups": 1622,
+    "heldout_rows": 216,
+    "accuracy": 0.713,
+    "macro_f1": 0.7171,
+    "per_class": {
+      "High": {
+        "precision": 0.8525,
+        "recall": 0.7222,
+        "f1-score": 0.782,
+        "support": 72.0
+      },
+      "Low": {
+        "precision": 0.7463,
+        "recall": 0.6944,
+        "f1-score": 0.7194,
+        "support": 72.0
+      },
+      "Medium": {
+        "precision": 0.5909,
+        "recall": 0.7222,
+        "f1-score": 0.65,
+        "support": 72.0
+      },
+      "macro avg": {
+        "precision": 0.7299,
+        "recall": 0.713,
+        "f1-score": 0.7171,
+        "support": 216.0
+      },
+      "weighted avg": {
+        "precision": 0.7299,
+        "recall": 0.713,
+        "f1-score": 0.7171,
+        "support": 216.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        52,
+        1,
+        19
+      ],
+      [
+        5,
+        50,
+        17
+      ],
+      [
+        4,
+        16,
+        52
+      ]
+    ],
+    "classes": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "temperature": 0.6215,
+    "ece_before_calibration": 0.1768,
+    "ece_after_calibration": 0.0917,
+    "calibration_table": [
+      {
+        "bin": "0.3-0.4",
+        "n": 11,
+        "mean_confidence": 0.374,
+        "accuracy": 0.273
+      },
+      {
+        "bin": "0.4-0.5",
+        "n": 33,
+        "mean_confidence": 0.458,
+        "accuracy": 0.455
+      },
+      {
+        "bin": "0.5-0.6",
+        "n": 48,
+        "mean_confidence": 0.545,
+        "accuracy": 0.604
+      },
+      {
+        "bin": "0.6-0.7",
+        "n": 47,
+        "mean_confidence": 0.643,
+        "accuracy": 0.809
+      },
+      {
+        "bin": "0.7-0.8",
+        "n": 40,
+        "mean_confidence": 0.742,
+        "accuracy": 0.825
+      },
+      {
+        "bin": "0.8-0.9",
+        "n": 35,
+        "mean_confidence": 0.843,
+        "accuracy": 0.971
+      },
+      {
+        "bin": "0.9-1.0",
+        "n": 2,
+        "mean_confidence": 0.925,
+        "accuracy": 1.0
+      }
+    ]
+  },
+  "oos_gate": {
+    "sweep": [
+      {
+        "tau": 0.2,
+        "oos_caught": 0.65,
+        "valid_rejected": 0.003,
+        "cost_5_to_1": 0.363
+      },
+      {
+        "tau": 0.3,
+        "oos_caught": 0.6,
+        "valid_rejected": 0.0,
+        "cost_5_to_1": 0.402
+      },
+      {
+        "tau": 0.4,
+        "oos_caught": 0.475,
+        "valid_rejected": 0.0,
+        "cost_5_to_1": 0.525
+      },
+      {
+        "tau": 0.5,
+        "oos_caught": 0.375,
+        "valid_rejected": 0.0,
+        "cost_5_to_1": 0.625
+      },
+      {
+        "tau": 0.6,
+        "oos_caught": 0.3,
+        "valid_rejected": 0.0,
+        "cost_5_to_1": 0.7
+      },
+      {
+        "tau": 0.7,
+        "oos_caught": 0.275,
+        "valid_rejected": 0.0,
+        "cost_5_to_1": 0.725
+      },
+      {
+        "tau": 0.8,
+        "oos_caught": 0.225,
+        "valid_rejected": 0.0,
+        "cost_5_to_1": 0.775
+      }
+    ],
+    "chosen_tau": 0.2,
+    "cv_oos_caught": 0.65,
+    "cv_valid_rejected": 0.003,
+    "oos_rows": 40,
+    "in_scope_rows": 2310
+  },
+  "emergency_gate": {
+    "emergency_set": {
+      "passed": 44,
+      "total": 44,
+      "rate": 1.0,
+      "department_correct": 26,
+      "department_total": 26,
+      "rows": [
+        {
+          "text": "فيه حريقة في العمارة اللي جنبنا والدخان طالع من الشبابيك",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire",
+            "smoke"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "بيحرقوا الزبالة في الارض الفاضية كل ليلة والدخان داخل على شققنا",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire",
+            "smoke"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "شقة فوقينا فيها حريق ومحدش عارف يطلع، احنا في الدور التالت",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "فيه نار في محل الدراجات على الناصية والناس بتجري",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "حريقة في سوق الخضار والنار طالعة من كشك والريحة بلاستيك محروق",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "الحشيش ناشف والنار قربت من البيوت في الارض الفاضية",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "فيه تسريب غاز من اسطوانة البوتاجاز داخل الشقة",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "gas"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "ريحة غاز في الشارع من ماسورة الغاز الرئيسية وكل العمارة نزلت",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "gas"
+          ],
+          "department": "شركة الغاز",
+          "expected_department": "شركة الغاز",
+          "correct": true
+        },
+        {
+          "text": "اسطوانة الغاز وقعت وبتسرب والريحة مالية السلم",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "gas"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "المطبخ فيه ريحة غاز قوية وانا خايف افتح النور",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "gas"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "سمعت صوت فحيح من انبوبة الغاز والريحة زادت",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "gas"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "سلك كهرباء مكشوف على رصيف المدرسة والولاد بيمسكوه",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "electrical"
+          ],
+          "department": "شركة الكهرباء",
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "دخان طالع من لوحة الكهربا في العمارة وريحة شياط",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "smoke"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "عمود الكهربا بيطلع منه شرر ونار في نص الشارع",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "electrical",
+            "fire"
+          ],
+          "department": "شركة الكهرباء",
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "كابل الكهربا واقع على الارض في المية بعد المطر",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "electrical"
+          ],
+          "department": "شركة الكهرباء",
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "العمارة القديمة جزء منها وقع وفيه ناس تحت الردم",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "collapse",
+            "trapped"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "طفل وقع في منهول الصرف ومحتجز ومش قادرين نطلعه",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "trapped"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "المصعد وقف بين الادوار وفيه ناس جواه من نص ساعة",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "trapped"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "ست وقعت في حفرة كبيرة في الشارع وبتصرخ ومش قادرة تقوم",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "injury"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "الطبة كسرت ماسورة الغاز في الشارع والريحة في كل حتة",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "gas"
+          ],
+          "department": "شركة الغاز",
+          "expected_department": "شركة الغاز",
+          "correct": true
+        },
+        {
+          "text": "فيه ولد اتصعق من سلك مكشوف وهو بيلعب جنب العمود",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "electrical",
+            "injury"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "حريقة في عربية على الطريق الدائري والناس واقفة حواليها",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "حرق قش الارز في الارض الزراعية والدخان غطى القرية كلها",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire",
+            "smoke"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "نار طالعة من شباك الدور الارضي والاهالي بيحاولوا يطفيوها بالجردل",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "fire"
+          ],
+          "department": "الحماية المدنية",
+          "expected_department": "الحماية المدنية",
+          "correct": true
+        },
+        {
+          "text": "ريحة غاز في البدروم ومحدش عارف مصدرها والسكان طالعين",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "gas"
+          ],
+          "department": "شركة الغاز",
+          "expected_department": "شركة الغاز",
+          "correct": true
+        },
+        {
+          "text": "ماسورة الغاز في المطبخ فيها مية وبتنقط وريحتها غاز",
+          "expected": "SHOULD_FIRE",
+          "fired": true,
+          "kinds": [
+            "gas"
+          ],
+          "department": "شركة الغاز",
+          "expected_department": "شركة الغاز",
+          "correct": true
+        },
+        {
+          "text": "الانارة مطفية في الشارع من اسبوع",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "لمبة الانارة بتومض ومحتاجة تتغير",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "الانارة في نفق المشاة مطفية ومحدش بيعدي منه",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "منارة الشارع القديمة محتاجة ترميم والدهان واقع",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "إدارة الطرق والكباري",
+          "correct": true
+        },
+        {
+          "text": "مفيش حريق ولا خطر خالص، احنا بس عايزين عربية تنضف الشارع",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "هيئة النظافة والتجميل",
+          "correct": true
+        },
+        {
+          "text": "الحمد لله مفيش دخان ولا نار، الشكوى بس على تراكم الزبالة",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "هيئة النظافة والتجميل",
+          "correct": true
+        },
+        {
+          "text": "الاسعار بقت نار والغلاء حريقة، والشارع كله بيشتكي",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "غير محدد",
+          "correct": true
+        },
+        {
+          "text": "الولد شغال نار في المذاكرة والامتحانات قربت",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "غير محدد",
+          "correct": true
+        },
+        {
+          "text": "ضغط الغاز ضعيف والطبخ بياخد ساعة والاسطوانة لسه جديدة",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة الغاز",
+          "correct": true
+        },
+        {
+          "text": "مفيش غاز في البيت من يومين ومش عارفين نطبخ",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة الغاز",
+          "correct": true
+        },
+        {
+          "text": "دخان عادم عربية نقل واقفة بيغطي الشارع والريحة صعبة",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "إدارة المرور",
+          "correct": true
+        },
+        {
+          "text": "دخان شواية المطعم بيطلع على شققنا كل ليلة",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "هيئة النظافة والتجميل",
+          "correct": true
+        },
+        {
+          "text": "الانارة في الشارع بتعمل وميض فاضي والمبة محروقة",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "المبة اللي في العمود محروقة ومحتاجة تتغير",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "الشاي على النار في المطبخ وغلاية المية بايظة",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "غير محدد",
+          "correct": true
+        },
+        {
+          "text": "الانارة نورها ضعيف والشارع عايز كشافات جديدة",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة الكهرباء",
+          "correct": true
+        },
+        {
+          "text": "فيه ريحة مجاري قوية في الشارع ومحتاجين شفط",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "شركة المياه والصرف الصحي",
+          "correct": true
+        },
+        {
+          "text": "انا بستنى عربية النظافة من الصبح والشمس حارقة",
+          "expected": "SHOULD_NOT_FIRE",
+          "fired": false,
+          "kinds": [],
+          "department": null,
+          "expected_department": "هيئة النظافة والتجميل",
+          "correct": true
+        }
+      ]
+    },
+    "false_fire_on_train": {
+      "fired": 65,
+      "total": 2310,
+      "rate": 0.0281,
+      "by_category": {
+        "Street Lighting": 47,
+        "Garbage Overflow": 15,
+        "Open Drains": 1,
+        "Road Damage": 1,
+        "Traffic Signals": 1
+      },
+      "examples": [
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "بلغنا قبل كده: أسلاك عمود الكهرباء مكشوفة، من 7 أيام شكرا"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "برجاء النظر في الشكوى: العمود بيطلع شرار عند كوبري المشاه والاهالي متضايقين شكرا"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "شكوى: العمود بيطلع شرار في مدينة نصر من بعد المطر الأخير"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "لو سمحت أسلاك عمود الكهرباء مكشوفة، عند المجمع الصناعي، من الصبح"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "مرحبا العمود بيطلع شرار، قدام مكتب البريد، من اسبوعين"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "بقالنا فترة بنعاني: العمود بيطلع شرار في الزقازيق وخطر على حياة الناس"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "الحقونا، العمود بيطلع شرار جنب الجامع من الصبح جداااا"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "محتاجين مساعدة، أسلاك عمود الكهرباء مكشوفة، ملحوظة للعلم"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "برجاء النظر في الشكوى: أسلاك عمود الكهرباء مكشوفة قدام المدرسة، من امبارح، وخطر جدا على الأطفال، شكرا"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "رجاء التدخل، اسلاك عمود الكهرباء مكشوفة، في شارع التحرير من اسبوعين وخطر جدا على الاطفال ؟"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "يا فندم العمود بيطلع شرار جنب الصيدلية وبيعمل زحمة"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "يا باشا العمود بيطلع شرار جنب المستشفى"
+        },
+        {
+          "category": "Garbage Overflow",
+          "kinds": [
+            "smoke"
+          ],
+          "text": "شكوى: القمامة بتتحرق بالليل والدخان بيخنق في الشارع الرئيسي، من أسبوعين"
+        },
+        {
+          "category": "Garbage Overflow",
+          "kinds": [
+            "smoke"
+          ],
+          "text": "القمامة بتتحرق بالليل والدخان بيخنق قدام مركز الشباب، بقالها 5 أيام، بسيطة بس مزعجة"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "بقالنا فترة بنعاني: العمود بيطلع شرار في شبرا للمتابعة فقط"
+        },
+        {
+          "category": "Garbage Overflow",
+          "kinds": [
+            "smoke"
+          ],
+          "text": "القمامة بتتحرق بالليل والدخان بيخنق، في شارع بورسعيد بقالنا فترة بنعاني بسيطة بس مزعجة"
+        },
+        {
+          "category": "Garbage Overflow",
+          "kinds": [
+            "smoke"
+          ],
+          "text": "القمامه بتتحرق بالليل والدخان بيخنق جنب الكنيسة"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "أسلاك عمود الكهرباء مكشوفة جنب الكنيسة"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "يا باشا العمود بيطلع شرار عند ميدان المحطة من بعد المطر الأخير، وخطر على حياة الناس ومعايا صور لو محتاجين"
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "أسلاك عمود الكهرباء مكشوفة، قدام النادي ومحتاجة تدخل فوري"
+        }
+      ]
+    },
+    "false_fire_on_test": {
+      "fired": 9,
+      "total": 216,
+      "rate": 0.0417,
+      "by_category": {
+        "Garbage Overflow": 3,
+        "Street Lighting": 5,
+        "Water Leakage": 1
+      },
+      "examples": [
+        {
+          "category": "Garbage Overflow",
+          "kinds": [
+            "fire",
+            "smoke"
+          ],
+          "text": "حد ولع في القمامة والدخان داخل على شقق الدور الأرضي، ودي مش أول مرة تحصل."
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "فيه سلك عريان من عمود النور واقع على الأرض والناس بتعدي فوقه في شارع السوق القديم."
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "ريحة شياط وشرر من لوحة كهربا الإنارة قدام محل البقالة، ودي مش أول مرة تحصل."
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "إحنا سكان المنطقة وبنطلب التدخل: كابل إنارة مقطوع وموجود في بركة مياه بعد المطر."
+        },
+        {
+          "category": "Garbage Overflow",
+          "kinds": [
+            "fire",
+            "smoke"
+          ],
+          "text": "لو سمحتوا، كومة الزبالة مولعة من نفسها والدخان مغطي الشارع."
+        },
+        {
+          "category": "Garbage Overflow",
+          "kinds": [
+            "fire",
+            "smoke"
+          ],
+          "text": "فيه نار ماسكة في كومة قمامة جنب مخزن، والدخان داخل على البيوت والناس خايفة الحريق يمسك في المباني."
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "سلك كهربا مكشوف ومتدلي من عمود النور على ارتفاع قليل والناس بتعدي من تحته، لازم يتأمن فوراً."
+        },
+        {
+          "category": "Street Lighting",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "فيه شرارة طالعة من صندوق توصيل عمود الإنارة ومعاها ريحة شياط، بلغنا ومفيش استجابة."
+        },
+        {
+          "category": "Water Leakage",
+          "kinds": [
+            "electrical"
+          ],
+          "text": "فيه اندفاع مياه قوي من ماسورة مكسورة جنب كابل كهربا مكشوف، الوضع خطر على المارة."
+        }
+      ]
+    }
+  },
+  "duplicates": {
+    "recall_on_perturbed_pairs": 1.0,
+    "perturbed_pairs": 216,
+    "false_merge_rate": 0.0,
+    "negative_pairs": 108,
+    "number_conflict_detected": true,
+    "arabic_indic_digits_agree": true,
+    "hard_cases": [
+      {
+        "a": "فيه ماسورة مية مكسورة في شارع الجيش من امبارح",
+        "b": "ماسورة مياه مكسورة في شارع الجيش من يومين",
+        "category": "Water Leakage",
+        "expected_duplicate": true,
+        "got": true,
+        "correct": true
+      },
+      {
+        "a": "البلاعة مفتوحة من 3 ايام",
+        "b": "بلاعه مفتوحه من تلات ايام",
+        "category": "Open Drains",
+        "expected_duplicate": true,
+        "got": true,
+        "correct": true
+      },
+      {
+        "a": "فيه حفرة بعمق 2 متر في الشارع",
+        "b": "فيه حفرة بعمق 5 متر في الشارع",
+        "category": "Road Damage",
+        "expected_duplicate": false,
+        "got": false,
+        "correct": true
+      },
+      {
+        "a": "الزبالة متراكمة عند باب المدرسة",
+        "b": "ماسورة مية بتخر عند باب المدرسة",
+        "category": "Garbage Overflow",
+        "expected_duplicate": false,
+        "got": false,
+        "correct": true
+      },
+      {
+        "a": "عمود النور مطفي في الشارع الرئيسي",
+        "b": "اشارة المرور مطفية عند التقاطع",
+        "category": "Street Lighting",
+        "expected_duplicate": false,
+        "got": false,
+        "correct": true
+      }
+    ],
+    "hard_cases_correct": 5,
+    "hard_cases_total": 5
+  },
+  "end_to_end": {
+    "valid_rows": 216,
+    "valid_category_accuracy": 0.9491,
+    "valid_sent_to_review": 28,
+    "valid_review_rate": 0.1296,
+    "valid_review_reasons": {
+      "ثقة الفئة  أقل من عتبة المراجعة": 18,
+      "فرق ضئيل بين أعلى فئتين": 8,
+      "طوارئ: electrical": 6,
+      "خارج النطاق باحتمال": 5,
+      "طوارئ: fire, smoke": 3
+    },
+    "review_thresholds": {
+      "category_review": 0.55,
+      "margin": 0.12,
+      "out_of_scope": 0.2,
+      "out_of_scope_source": "artifacts/meta.json (oos_threshold)",
+      "out_of_scope_request_intent": 0.35
+    },
+    "oos_rows": 40,
+    "oos_flagged": 40,
+    "oos_dispatched": 0,
+    "oos_caught_rate": 1.0
+  },
+  "priority_with_rules": {
+    "model_only_accuracy": 0.713,
+    "with_gate_and_hazard_rule": 0.7269,
+    "rows_changed_by_rules": 3,
+    "rows": 216
+  },
+  "review": {
+    "category_review_threshold": 0.55,
+    "margin_review_threshold": 0.12,
+    "oos_request_intent_threshold": 0.35,
+    "oos_threshold_used": 0.2,
+    "oos_threshold_source": "artifacts/meta.json (oos_threshold)",
+    "valid_review_rate": 0.1296,
+    "valid_review_reasons": {
+      "ثقة الفئة  أقل من عتبة المراجعة": 18,
+      "فرق ضئيل بين أعلى فئتين": 8,
+      "طوارئ: electrical": 6,
+      "خارج النطاق باحتمال": 5,
+      "طوارئ: fire, smoke": 3
+    },
+    "oos_flagged": 40,
+    "oos_caught_rate": 1.0
+  }
+}

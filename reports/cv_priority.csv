@@ -1,0 +1,5 @@
+﻿,cv_macro_f1,cv_accuracy,seconds
+tfidf_logreg,0.73,0.7255,2.7
+tfidf_linsvc_calibrated,0.7493,0.7481,2.5
+char_logreg,0.7433,0.7394,2.7
+tfidf_logreg_plain,0.7383,0.739,2.1

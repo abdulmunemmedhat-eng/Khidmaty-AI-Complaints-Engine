@@ -1,0 +1,35 @@
+{
+  "version": "10.0.0",
+  "trained_at": "2026-12-09 02:48:17",
+  "train_rows": 2310,
+  "category_model": "char_logreg",
+  "priority_model": "tfidf_linsvc_calibrated",
+  "oos_threshold": 0.2,
+  "category_heldout_accuracy": 0.9491,
+  "priority_heldout_accuracy": 0.713,
+  "environment": {
+    "python": "3.12.16",
+    "scikit-learn": "1.7.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "environment_note": "written by train/train_models.py in the same run that saves the artifacts; app.py refuses to serve when these versions do not match",
+  "review": {
+    "category_review_threshold": 0.55,
+    "margin_review_threshold": 0.12,
+    "oos_request_intent_threshold": 0.35,
+    "oos_threshold_used": 0.2,
+    "oos_threshold_source": "artifacts/meta.json (oos_threshold)",
+    "valid_review_rate": 0.1296,
+    "valid_review_reasons": {
+      "ثقة الفئة  أقل من عتبة المراجعة": 18,
+      "فرق ضئيل بين أعلى فئتين": 8,
+      "طوارئ: electrical": 6,
+      "خارج النطاق باحتمال": 5,
+      "طوارئ: fire, smoke": 3
+    },
+    "oos_flagged": 40,
+    "oos_caught_rate": 1.0
+  }
+}

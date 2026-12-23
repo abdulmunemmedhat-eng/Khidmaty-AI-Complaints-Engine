@@ -1,0 +1,217 @@
+﻿text,true,pred,confidence,task
+من فضلكم في كومة زبالة كبيرة لازقة في سور المدرسة والطلبة بتعدي من جنبها كل يوم عند مدخل القرية.,Garbage Overflow,Garbage Overflow,0.9969,category
+مساء الخير، فيه حيوان نافق وسط المخلفات عند مدخل الشارع والريحة بقت لا تطاق.,Garbage Overflow,Garbage Overflow,0.9679,category
+حد ولع في القمامة والدخان داخل على شقق الدور الأرضي، ودي مش أول مرة تحصل.,Garbage Overflow,Garbage Overflow,0.9937,category
+إحنا سكان المنطقة وبنطلب التدخل: مخلفات كتير سادة نص الطريق قدام المستوصف ومش عارفين ندخل.,Garbage Overflow,Road Damage,0.8451,category
+أكياس الزبالة مفتوحة وفيها مخلفات حادة مرمية جنب ملعب الأطفال بجوار مدرسة النيل.,Garbage Overflow,Garbage Overflow,0.9999,category
+مساء الخير، القمامة اتحولت لمقلب جنب فرن العيش وفيه فئران طالعة منه.,Garbage Overflow,Garbage Overflow,0.9754,category
+فيه مخلفات مجهولة وعبوات كيماوية مرمية مع الزبالة في أرض فضاء وسط البيوت، ودي مش أول مرة تحصل.,Garbage Overflow,Garbage Overflow,1.0,category
+إحنا سكان المنطقة وبنطلب التدخل: الناس بتعدي من وسط كومة مخلفات بناء ضخمة ومفيش رصيف آمن.,Garbage Overflow,Garbage Overflow,0.9989,category
+عربية الجمع بقالها أسبوع مجتش للشارع الجانبي والصناديق طفحت قدام الوحدة الصحية.,Garbage Overflow,Garbage Overflow,0.4846,category
+مساء الخير، كل يوم بنلاقي أكياس جديدة حوالين الصندوق ومفيش رفع منتظم.,Garbage Overflow,Garbage Overflow,0.9463,category
+مخلفات سوق الخضار بتفضل لحد الصبح بعد انتهاء السوق، ودي مش أول مرة تحصل.,Garbage Overflow,Garbage Overflow,0.9852,category
+إحنا سكان المنطقة وبنطلب التدخل: الأرض الفاضية اللي جنبنا بقت نقطة تجميع للقمامة والموضوع بيتكرر.,Garbage Overflow,Garbage Overflow,0.9669,category
+الصندوق اتنقل من مكانه والناس بترمي المخلفات على الرصيف في شارع الجمهورية.,Garbage Overflow,Garbage Overflow,0.9847,category
+مساء الخير، الزبالة بتتراكم عند مدخل الحارة وعايزين مرور يومي للعربية.,Garbage Overflow,Garbage Overflow,0.9985,category
+فيه كراتين وأثاث قديم متسابين من كام يوم ومضايقين السكان، ودي مش أول مرة تحصل.,Garbage Overflow,Garbage Overflow,0.7248,category
+إحنا سكان المنطقة وبنطلب التدخل: القمامة بتتجمع حوالين أعمدة الشارع وبتسد جزء من الممر.,Garbage Overflow,Garbage Overflow,0.9185,category
+سلة الشارع مليانة من امبارح ومحتاجة تفريغ جنب محطة القطر.,Garbage Overflow,Garbage Overflow,0.4497,category
+مساء الخير، فيه كيسين زبالة جنب الرصيف محتاجين يتشالوا.,Garbage Overflow,Garbage Overflow,0.9725,category
+بقايا خضار بسيطة عند مدخل السوق بعد انتهاء البيع، ودي مش أول مرة تحصل.,Garbage Overflow,Garbage Overflow,0.5903,category
+إحنا سكان المنطقة وبنطلب التدخل: يا ريت حد يكنس حوالين صندوق القمامة بعد تفريغه.,Garbage Overflow,Garbage Overflow,0.9938,category
+الصندوق الصغير غطاه مكسور والزبالة بتقع منه عند مدخل القرية.,Garbage Overflow,Garbage Overflow,0.9874,category
+مساء الخير، فيه ورق وكرتون متناثر في الناصية محتاج رفع.,Garbage Overflow,Garbage Overflow,0.3972,category
+مخلفات بسيطة من تنظيف محل لسه موجودة قدام الباب، ودي مش أول مرة تحصل.,Garbage Overflow,Garbage Overflow,0.9787,category
+إحنا سكان المنطقة وبنطلب التدخل: محتاجين سلة إضافية عند أول الشارع عشان الموجودة صغيرة.,Garbage Overflow,Garbage Overflow,0.4767,category
+فيه سلك عريان من عمود النور واقع على الأرض والناس بتعدي فوقه في شارع السوق القديم.,Street Lighting,Street Lighting,0.9946,category
+مساء الخير، عمود الإنارة خبط في عربية وميله بقى ناحية مدخل العمارة.,Street Lighting,Street Lighting,0.9996,category
+ريحة شياط وشرر من لوحة كهربا الإنارة قدام محل البقالة، ودي مش أول مرة تحصل.,Street Lighting,Street Lighting,0.9853,category
+إحنا سكان المنطقة وبنطلب التدخل: كشاف وقع ومعاه جزء من السلك وبقى مدلدل في مستوى الأطفال.,Street Lighting,Street Lighting,0.6772,category
+غطاء صندوق الكهرباء مفتوح والأسلاك باينة في شارع ضيق في منطقة مساكن الشباب.,Street Lighting,Street Lighting,0.9831,category
+مساء الخير، عمود نور اتخلع من القاعدة وبقى متسند على سور بيت.,Street Lighting,Street Lighting,0.9921,category
+فيه ماس كهربائي متكرر في العمود اللي جنب موقف الميكروباص، ودي مش أول مرة تحصل.,Street Lighting,Street Lighting,0.9706,category
+إحنا سكان المنطقة وبنطلب التدخل: كابل إنارة مقطوع وموجود في بركة مياه بعد المطر.,Street Lighting,Street Lighting,0.5257,category
+الشارع من أوله لآخره ضلمة بقاله تلات أيام عند موقف البلد.,Street Lighting,Street Lighting,0.8773,category
+مساء الخير، الكشافات اللي ناحية المسجد مطفية ومفيش رؤية بالليل.,Street Lighting,Street Lighting,0.9968,category
+عمودين نور بيفصلوا كل شوية في شارع المدارس، ودي مش أول مرة تحصل.,Street Lighting,Street Lighting,0.9865,category
+إحنا سكان المنطقة وبنطلب التدخل: بلغنا عن إنارة الطريق الدائري الداخلي ولسه مفيش صيانة.,Street Lighting,Road Damage,0.4339,category
+اللمبات اتحرقت في نص الشارع والناس بتستخدم كشافات الموبايل في شارع المحطة.,Street Lighting,Street Lighting,0.996,category
+مساء الخير، النور ضعيف جداً عند مدخل المنطقة من بعد المغرب.,Street Lighting,Street Lighting,0.968,category
+الكشاف اللي فوق التقاطع مش بينور بانتظام، ودي مش أول مرة تحصل.,Street Lighting,Street Lighting,0.9361,category
+إحنا سكان المنطقة وبنطلب التدخل: جزء من الرصيف مش منور بسبب عطل في العمود الأخير.,Street Lighting,Street Lighting,0.5103,category
+لمبة واحدة في أول الشارع محتاجة تغيير في الحي التاني.,Street Lighting,Street Lighting,0.9288,category
+مساء الخير، الكشاف قدام البيت بيعمل وميض كل شوية.,Street Lighting,Street Lighting,0.9815,category
+النور مش مضبوط على الرصيف وعايزين توجيه للكشاف، ودي مش أول مرة تحصل.,Street Lighting,Street Lighting,0.5398,category
+إحنا سكان المنطقة وبنطلب التدخل: عمود الإنارة شغال لكن الإضاءة ضعيفة شوية.,Street Lighting,Street Lighting,0.9999,category
+اللمبة اللي عند مدخل الحارة فصلت من امبارح في شارع السوق القديم.,Street Lighting,Street Lighting,0.5037,category
+مساء الخير، غطاء الكشاف متسخ ومأثر على شدة النور.,Street Lighting,Street Lighting,0.9893,category
+فيه عمود واحد مطفي في شارع فرعي قصير، ودي مش أول مرة تحصل.,Street Lighting,Street Lighting,0.9793,category
+إحنا سكان المنطقة وبنطلب التدخل: يا ريت صيانة بسيطة للكشاف اللي جنب المخبز.,Street Lighting,Street Lighting,0.6274,category
+عربية وقعت في حفرة عميقة عند المنحنى واتكسر جزء من العفشة عند موقف البلد.,Road Damage,Road Damage,0.9959,category
+مساء الخير، فيه هبوط مفاجئ في نص الطريق والطبقة اللي فوقه بتنهار.,Road Damage,Road Damage,0.9982,category
+فتحة كبيرة مكان غطاء غرفة المرافق ومفيش أي حاجز تحذير، ودي مش أول مرة تحصل.,Road Damage,Open Drains,0.9439,category
+إحنا سكان المنطقة وبنطلب التدخل: الأسفلت اتشال وظهر فراغ تحت الطريق جنب موقف المدرسة.,Road Damage,Road Damage,0.9985,category
+حفرة مش باينة بسبب الميه وعربية ملاكي دخلت فيها بالعجلة في شارع المحطة.,Road Damage,Road Damage,0.6473,category
+مساء الخير، جزء من الرصيف انهار وبقى فيه حديد تسليح بارز ناحية المارة.,Road Damage,Road Damage,0.8506,category
+الطريق هبط جنب عمود كبير وبقى مهدد العربيات اللي بتعدي، ودي مش أول مرة تحصل.,Road Damage,Road Damage,0.9692,category
+إحنا سكان المنطقة وبنطلب التدخل: فيه شق عريض ممتد في الكوبري وقطع خرسانة بتقع منه.,Road Damage,Road Damage,0.584,category
+الشارع مليان نقر صغيرة وبيحتاج إعادة رصف في الحي التاني.,Road Damage,Road Damage,0.9847,category
+مساء الخير، الأسفلت قدام المحلات اتقشر وبقى صعب على العربيات.,Road Damage,Road Damage,0.9887,category
+الرصيف مكسور على طول الشارع والناس بتمشي في الطريق، ودي مش أول مرة تحصل.,Road Damage,Road Damage,0.999,category
+إحنا سكان المنطقة وبنطلب التدخل: بعد توصيل الغاز سابوا الحفر من غير تسوية كويسة.,Road Damage,Road Damage,0.7861,category
+مطب صناعي عالي ومش متعلم وبيفاجئ السواقين في شارع السوق القديم.,Road Damage,Road Damage,0.9826,category
+مساء الخير، فيه تكسير في أول الشارع من أعمال صيانة قديمة ولسه متصلحش.,Road Damage,Road Damage,0.4,category
+مياه المطر كشفت عيوب الرصف وبقت فيه حفر متفرقة، ودي مش أول مرة تحصل.,Road Damage,Road Damage,0.9662,category
+إحنا سكان المنطقة وبنطلب التدخل: الطريق محتاج طبقة أسفلت جديدة لأن القديم اتآكل.,Road Damage,Road Damage,0.9991,category
+حجر رصيف واحد مفكوك عند ناصية الشارع في منطقة مساكن الشباب.,Road Damage,Road Damage,0.9617,category
+مساء الخير، فيه رقعة أسفلت صغيرة محتاجة تتساوى.,Road Damage,Road Damage,0.9719,category
+بلاطة الرصيف قدام الصيدلية مكسورة، ودي مش أول مرة تحصل.,Road Damage,Road Damage,0.9896,category
+إحنا سكان المنطقة وبنطلب التدخل: مطب صغير محتاج إعادة دهان وتحديد.,Road Damage,Road Damage,0.9371,category
+شق بسيط في الأسفلت جنب مدخل الجراج عند موقف البلد.,Road Damage,Road Damage,0.9979,category
+مساء الخير، جزء محدود من الرصيف منخفض عن باقي البلاط.,Road Damage,Road Damage,0.8366,category
+حافة الطريق محتاجة ترقيع بسيط عند البوابة، ودي مش أول مرة تحصل.,Road Damage,Road Damage,0.9869,category
+إحنا سكان المنطقة وبنطلب التدخل: فيه بلاطتين مخلوعين من الرصيف ومحتاجين تركيب.,Road Damage,Road Damage,0.7923,category
+الإشارة مش شغالة خالص عند تقاطع الموقف والعربيات بتعدي عشوائي في شارع السوق القديم.,Traffic Signals,Traffic Signals,0.9995,category
+مساء الخير، إشارة الاتجاهين فتحت أخضر مع بعض والناس فرملت فجأة.,Traffic Signals,Traffic Signals,0.9971,category
+إشارة عبور الطلبة قدام المدرسة مطفية ومفيش حد بينظم المرور، ودي مش أول مرة تحصل.,Traffic Signals,Traffic Signals,0.9996,category
+إحنا سكان المنطقة وبنطلب التدخل: الإشارة واقفة على الأخضر ومش بتغير وده عامل تصادمات قريبة.,Traffic Signals,Traffic Signals,0.9974,category
+الإشارة اتخلعت من مكانها وبقت مواجهة للاتجاه الغلط في منطقة مساكن الشباب.,Traffic Signals,Traffic Signals,0.9989,category
+مساء الخير، لمبات الإشارة كلها مطفية في تقاطع سريع ومفيش بديل لتنظيم السير.,Traffic Signals,Traffic Signals,0.9959,category
+الإشارة بتدي أحمر وأخضر في نفس اللحظة بسبب عطل واضح، ودي مش أول مرة تحصل.,Traffic Signals,Traffic Signals,0.9993,category
+إحنا سكان المنطقة وبنطلب التدخل: الإشارة بتفصل وقت الذروة والتقاطع بيتحول لفوضى.,Traffic Signals,Traffic Signals,0.9998,category
+وقت الإشارة قصير ومش بيلحق يعدي الطابور عند موقف البلد.,Traffic Signals,Traffic Signals,0.9987,category
+مساء الخير، العد التنازلي مش ظاهر من يوم الجمعة.,Traffic Signals,Traffic Signals,0.8398,category
+الإشارة بتتأخر في التحويل وبتعمل تكدس لحد الميدان، ودي مش أول مرة تحصل.,Traffic Signals,Traffic Signals,0.999,category
+إحنا سكان المنطقة وبنطلب التدخل: لمبة السهم مش بتنور في اتجاه اليمين.,Traffic Signals,Street Lighting,0.557,category
+الإشارة بتعلق شوية وبعدين ترجع تشتغل لوحدها في شارع المحطة.,Traffic Signals,Traffic Signals,0.9994,category
+مساء الخير، التوقيت محتاج ضبط لأن العربيات بتفضل واقفة كتير.,Traffic Signals,Traffic Signals,0.4428,category
+صوت إشارة المشاة مش شغال عند التقاطع، ودي مش أول مرة تحصل.,Traffic Signals,Traffic Signals,0.9999,category
+إحنا سكان المنطقة وبنطلب التدخل: شاشة العد التنازلي أرقامها باهتة ومش مقروءة.,Traffic Signals,Traffic Signals,0.6853,category
+رقم العد التنازلي في الإشارة مش واضح في الحي التاني.,Traffic Signals,Traffic Signals,1.0,category
+مساء الخير، لمبة واحدة في الإشارة ضعيفة وعايزة تغيير.,Traffic Signals,Traffic Signals,0.9845,category
+الإشارة بتصدر صوت متقطع رغم إن الألوان شغالة، ودي مش أول مرة تحصل.,Traffic Signals,Traffic Signals,0.9994,category
+إحنا سكان المنطقة وبنطلب التدخل: يا ريت يتم تنظيف عدسة الإشارة من التراب.,Traffic Signals,Traffic Signals,0.9966,category
+العد التنازلي بيختفي آخر ثانيتين في شارع السوق القديم.,Traffic Signals,Traffic Signals,0.7442,category
+مساء الخير، اتجاه السهم في لوحة الإشارة مش واضح بسبب الاتساخ.,Traffic Signals,Traffic Signals,0.9997,category
+الإشارة محتاجة مراجعة بسيطة في توقيت المشاة، ودي مش أول مرة تحصل.,Traffic Signals,Traffic Signals,0.9998,category
+إحنا سكان المنطقة وبنطلب التدخل: غطاء صغير في جسم الإشارة مفكوك ومحتاج تثبيت.,Traffic Signals,Traffic Signals,0.9572,category
+ماسورة المياه الرئيسية انفجرت والمياه بتطلع لحد عتبة البيوت في منطقة مساكن الشباب.,Water Leakage,Water Leakage,1.0,category
+مساء الخير، كسر ماسورة غرق مدخل عمارة وفيه لوحة كهربا قريبة من المياه.,Water Leakage,Water Leakage,0.999,category
+المياه بتندفع من تحت الأرض وبدأت تسحب الرمل من أساس الرصيف، ودي مش أول مرة تحصل.,Water Leakage,Water Leakage,0.9985,category
+إحنا سكان المنطقة وبنطلب التدخل: خط المياه اتفتح بقوة والشارع بقى بحيرة ومش عارفين نعدي.,Water Leakage,Water Leakage,0.9873,category
+فيه تسريب ضخم جنب غرفة الكهرباء والمياه بتوصل للكابلات عند موقف البلد.,Water Leakage,Water Leakage,0.997,category
+مساء الخير، كسر رئيسي تسبب في هبوط الأسفلت قدام مدخل المستشفى.,Water Leakage,Road Damage,0.9965,category
+المياه داخلة على البدروم من ماسورة مكسورة ومش قادرين نوقفها، ودي مش أول مرة تحصل.,Water Leakage,Water Leakage,0.9993,category
+إحنا سكان المنطقة وبنطلب التدخل: اندفاع المياه غطى الطريق وبيهدد دخول وخروج عربيات الطوارئ.,Water Leakage,Water Leakage,0.7408,category
+فيه ماسورة بتسرب من تحت الرصيف والمياه مش بتنشف في شارع المحطة.,Water Leakage,Water Leakage,1.0,category
+مساء الخير، المحبس العمومي بينقط بغزارة من أول الأسبوع.,Water Leakage,Water Leakage,0.8758,category
+تسريب في وصلة العمارة عامل بركة قدام المدخل، ودي مش أول مرة تحصل.,Water Leakage,Water Leakage,0.983,category
+إحنا سكان المنطقة وبنطلب التدخل: المياه بتطلع من فاصل الأسفلت كل يوم الصبح.,Water Leakage,Water Leakage,0.9824,category
+بلغنا عن تسريب في الخط الفرعي ولسه محدش عاين في الحي التاني.,Water Leakage,Water Leakage,0.9252,category
+مساء الخير، فيه رشح مستمر من ماسورة جنب المحلات.,Water Leakage,Water Leakage,0.9915,category
+عداد المياه الخارجي بيسرب وبيبلل الرصيف، ودي مش أول مرة تحصل.,Water Leakage,Water Leakage,0.9995,category
+إحنا سكان المنطقة وبنطلب التدخل: وصلة المياه عند أول الشارع محتاجة إصلاح.,Water Leakage,Water Leakage,0.9819,category
+تنقيط خفيف من الحنفية العمومية جنب المخبز في شارع السوق القديم.,Water Leakage,Water Leakage,0.939,category
+مساء الخير، فيه نقطة مياه بتظهر تحت المحبس من وقت للتاني.,Water Leakage,Water Leakage,0.9996,category
+الوصلة الخارجية محتاجة ربط بسيط عشان بتعرق، ودي مش أول مرة تحصل.,Water Leakage,Water Leakage,0.4139,category
+إحنا سكان المنطقة وبنطلب التدخل: بلل صغير حوالين العداد من غير تدفق واضح.,Water Leakage,Road Damage,0.4205,category
+المحبس محتاج تغيير جلدة لأنه بينقط في منطقة مساكن الشباب.,Water Leakage,Water Leakage,0.6491,category
+مساء الخير، فيه تسريب بسيط جداً من الوصلة بعد قفل المياه.,Water Leakage,Water Leakage,1.0,category
+نقطة مياه عند الرصيف محتاجة كشف، ودي مش أول مرة تحصل.,Water Leakage,Water Leakage,0.8448,category
+إحنا سكان المنطقة وبنطلب التدخل: الحنفية العامة مش بتتقفل للآخر وبتنزل مياه بسيطة.,Water Leakage,Water Leakage,0.9651,category
+البلاعة من غير غطا في نص الشارع وابني كان هيقع فيها عند موقف البلد.,Open Drains,Open Drains,0.9998,category
+مساء الخير، طفح صرف صحي داخل على البيوت والشارع كله بقى مياه ملوثة.,Open Drains,Open Drains,0.9975,category
+غطاء غرفة الصرف مكسور والفتحة عميقة جنب موقف الأطفال، ودي مش أول مرة تحصل.,Open Drains,Open Drains,0.999,category
+إحنا سكان المنطقة وبنطلب التدخل: بالوعة مفتوحة ومفيش أي علامة تحذير والعربيات بتتفاداها بالعافية.,Open Drains,Open Drains,0.6633,category
+الصرف طالع من البلاعة بكميات كبيرة وداخل على المحلات في شارع المحطة.,Open Drains,Open Drains,1.0,category
+مساء الخير، فتحة صرف مكشوفة قدام مركز طبي والناس معرضة تقع فيها.,Open Drains,Open Drains,0.9738,category
+غطاء البلاعة اتسرق والفتحة مش باينة بالليل، ودي مش أول مرة تحصل.,Open Drains,Open Drains,0.9992,category
+إحنا سكان المنطقة وبنطلب التدخل: مياه المجاري بتطفح عند مدخل العمارة وريحة المكان لا تحتمل.,Open Drains,Open Drains,0.9682,category
+البلاعة مسدودة ومياه الشارع بتقف بعد أي مطرة في الحي التاني.,Open Drains,Open Drains,0.9999,category
+مساء الخير، ريحة الصرف طالعة من المنهول بقالها يومين.,Open Drains,Open Drains,1.0,category
+فيه طفح بسيط بيتكرر كل مساء عند أول الحارة، ودي مش أول مرة تحصل.,Open Drains,Open Drains,0.6824,category
+إحنا سكان المنطقة وبنطلب التدخل: مياه راكدة حوالين البلاعات ومحتاجة تسليك.,Open Drains,Open Drains,0.9591,category
+غطاء البلاعة بيخبط مع مرور العربيات ومحتاج تثبيت في شارع السوق القديم.,Open Drains,Open Drains,0.9782,category
+مساء الخير، الصرف بطيء ومياه الغسيل بتفضل في الشارع.,Open Drains,Open Drains,0.9703,category
+انسداد في خط الصرف عامل تجمع مياه قدام المحلات، ودي مش أول مرة تحصل.,Open Drains,Open Drains,0.9777,category
+إحنا سكان المنطقة وبنطلب التدخل: البلاعة مش بتسحب كويس من بعد أعمال الحفر.,Open Drains,Open Drains,0.9187,category
+غطاء بلاعة بيتحرك لما عربية تعدي عليه في منطقة مساكن الشباب.,Open Drains,Open Drains,0.999,category
+مساء الخير، فيه ورق شجر متجمع فوق فتحة الصرف.,Open Drains,Open Drains,0.9992,category
+محتاجين تنظيف للرمل اللي حوالين البلاعة، ودي مش أول مرة تحصل.,Open Drains,Open Drains,0.981,category
+إحنا سكان المنطقة وبنطلب التدخل: غطاء المنهول منخفض سنة عن مستوى الأسفلت.,Open Drains,Open Drains,0.7839,category
+تجمع صغير للمياه جنب البلاعة بعد غسيل الشارع عند موقف البلد.,Open Drains,Open Drains,0.9967,category
+مساء الخير، البلاعة محتاجة رفع المخلفات الخفيفة من على الشبكة.,Open Drains,Open Drains,0.9968,category
+صوت غطاء الصرف عالي شوية لما العربيات تعدي، ودي مش أول مرة تحصل.,Open Drains,Open Drains,0.9942,category
+إحنا سكان المنطقة وبنطلب التدخل: فيه طين بسيط حوالين فتحة الصرف محتاج يتشال.,Open Drains,Open Drains,0.9911,category
+فيه مخلفات متراكمة قدام بوابة المدرسة والريحة والحشرات مأثرين على الأطفال عند مدخل القرية.,Garbage Overflow,Garbage Overflow,0.9988,category
+لو سمحتوا، كومة الزبالة مولعة من نفسها والدخان مغطي الشارع.,Garbage Overflow,Garbage Overflow,0.9999,category
+الصندوق الرئيسي بيتساب مليان يومين تلاتة قبل ما عربية النظافة تيجي قدام الوحدة الصحية.,Garbage Overflow,Garbage Overflow,0.9862,category
+لو سمحتوا، مخلفات المحلات بتترمي في نفس الركنة كل ليلة ومحدش بيرفعها.,Garbage Overflow,Garbage Overflow,0.9987,category
+كيس قمامة اتقطع ومحتوياته واقعة جنب الصندوق جنب محطة القطر.,Garbage Overflow,Garbage Overflow,0.9569,category
+لو سمحتوا، سلة صغيرة عند المخبز محتاجة تتفضى.,Garbage Overflow,Road Damage,0.4503,category
+فيه سلك كهرباء متدلي من العمود على مستوى وش الناس في الممر في شارع السوق القديم.,Street Lighting,Street Lighting,0.9962,category
+لو سمحتوا، قاعدة عمود النور اتكسرت والعمود بيتحرك مع الهوا.,Street Lighting,Street Lighting,0.9998,category
+الشارع اللي ورا المركز مطفي بالكامل من يومين عند موقف البلد.,Street Lighting,Street Lighting,0.9144,category
+لو سمحتوا، كشافات الناحية البحرية مش شغالة والجزء ده بقى ضلمة.,Street Lighting,Street Lighting,0.9939,category
+لمبة الكشاف بتضعف وتقوى بشكل متكرر في الحي التاني.,Street Lighting,Street Lighting,0.9895,category
+لو سمحتوا، النور عند أول الحارة محتاج لمبة جديدة.,Street Lighting,Street Lighting,0.983,category
+حفرة عميقة ظهرت بعد المطر وعربية نقل اتفاجئت بيها عند موقف البلد.,Road Damage,Road Damage,0.9894,category
+لو سمحتوا، جزء من الطريق اتآكل وبقى فيه حافة خرسانية ممكن تقلب عجلة عربية.,Road Damage,Road Damage,0.9968,category
+الرصف قدام العمارات متكسر من شغل المرافق ومحتاج إعادة في الحي التاني.,Road Damage,Road Damage,0.9985,category
+لو سمحتوا، الشارع بقى صعب على الكراسي المتحركة بسبب تكسير الرصيف.,Road Damage,Road Damage,0.7897,category
+بلاطة صغيرة مرفوعة عند مدخل العمارة في منطقة مساكن الشباب.,Road Damage,Road Damage,0.8282,category
+لو سمحتوا، الأسفلت عند المطبة محتاج تسوية خفيفة.,Road Damage,Road Damage,0.9933,category
+إشارة المرور واقفة على الأحمر في كل الاتجاهات والتقاطع متكدس في شارع السوق القديم.,Traffic Signals,Traffic Signals,1.0,category
+لو سمحتوا، إشارة المشاة بتدي سماح والعربيات لسه واخدة أخضر.,Traffic Signals,Traffic Signals,0.9995,category
+الزمن المخصص لعبور المشاة قليل ومش مناسب لكبار السن عند موقف البلد.,Traffic Signals,Traffic Signals,0.3688,category
+لو سمحتوا، الإشارة بتفصل ثواني وترجع تشتغل عند كل زحمة.,Traffic Signals,Traffic Signals,0.9998,category
+شاشة الإشارة محتاجة تنظيف عشان الأرقام مش باينة في الحي التاني.,Traffic Signals,Traffic Signals,0.9999,category
+لو سمحتوا، السهم الأخضر في الإشارة إضاءته ضعيفة.,Traffic Signals,Traffic Signals,0.9999,category
+ماسورة رئيسية مكسورة والمياه بتطلع من تحت الأسفلت بقوة في منطقة مساكن الشباب.,Water Leakage,Water Leakage,1.0,category
+لو سمحتوا، تسريب غزير غرق مدخل عمارة وفيه أطفال مش عارفين يخرجوا بأمان.,Water Leakage,Water Leakage,0.9174,category
+فيه رشح مستمر من وصلة المياه عند ناصية الشارع في شارع المحطة.,Water Leakage,Water Leakage,0.9995,category
+لو سمحتوا، المياه بتسرب من المحبس وبتعمل بركة طول النهار.,Water Leakage,Water Leakage,0.9996,category
+تنقيط بسيط من وصلة العداد الخارجية في شارع السوق القديم.,Water Leakage,Water Leakage,0.9034,category
+لو سمحتوا، الحنفية اللي في أول الشارع محتاجة تتقفل كويس.,Water Leakage,Street Lighting,0.5277,category
+منهول الصرف مفتوح في طريق المدرسة ومفيش غطا ولا حواجز عند موقف البلد.,Open Drains,Open Drains,0.9999,category
+لو سمحتوا، مياه الصرف بتطلع من البلاعة وبتدخل على جراج العمارة.,Open Drains,Open Drains,0.9995,category
+البلاعة بتنسد كل ما المطر ينزل وبتسيب مياه راكدة في الحي التاني.,Open Drains,Open Drains,0.977,category
+لو سمحتوا، فيه ريحة مجاري مستمرة من غرفة التفتيش جنب البيوت.,Open Drains,Open Drains,0.9978,category
+غطاء الصرف محتاج يتظبط عشان بيتهز في منطقة مساكن الشباب.,Open Drains,Open Drains,0.9964,category
+لو سمحتوا، شوية رمل وأوراق سادة فتحة البلاعة.,Open Drains,Open Drains,0.9994,category
+يا جماعة صندوق الزبالة اللي عند أول شارعنا مكسور، والناس بقت تحط الأكياس على الأرض والكلاب بتشدها.,Garbage Overflow,Garbage Overflow,0.9994,category
+من فضلكم حد يشيل المخلفات اللي متكومة قدام المحلات؟ بقالها كام يوم ومش عارفين نعدي بالعربيات.,Garbage Overflow,Garbage Overflow,0.9617,category
+القمامة بتتساب جنب فرن العيش وبتجيب حشرات، ياريت حملة نظافة للمنطقة.,Garbage Overflow,Garbage Overflow,0.9997,category
+فيه نار ماسكة في كومة قمامة جنب مخزن، والدخان داخل على البيوت والناس خايفة الحريق يمسك في المباني.,Garbage Overflow,Garbage Overflow,0.9937,category
+مخلفات هدم مرمية في نص الطريق ومقفلة مدخل الشارع، ومفيش أي حد جه يشيلها رغم البلاغ.,Garbage Overflow,Garbage Overflow,0.9619,category
+العربية بقالها أسبوع مبتعديش تجمع الزبالة من عندنا، الموضوع بقى متعب خصوصاً مع الحر.,Garbage Overflow,Garbage Overflow,0.9985,category
+غطاء البلاعة اللي قدام الصيدلية مش ثابت وبيتهز مع أي عربية تعدي.,Open Drains,Open Drains,0.9998,category
+فيه صرف طالع من البلاعة بعد كل غسلة شارع، والريحة بتفضل موجودة ساعات.,Open Drains,Open Drains,0.9998,category
+البالوعة عند ناصية الشارع مسدودة والمية بتقف بعد المطر ومش بتتصرف.,Open Drains,Open Drains,0.998,category
+غطاء غرفة الصرف اتخلع وبقت فتحة عميقة في نص الطريق، وممكن حد يقع فيها بالليل.,Open Drains,Open Drains,0.9901,category
+مياه الصرف بتطلع جوه مدخل العمارة وبدأت توصل للسلم، محتاجين تدخل سريع.,Open Drains,Water Leakage,0.5062,category
+يا ريت يتبعت حد يثبت غطا البلاعة، كل شوية بيتحرك وصوته مزعج لما العربيات تعدي.,Open Drains,Open Drains,0.9924,category
+فيه حتة أسفلت متآكلة قدام المخبز بس لسه العربيات بتعدي منها عادي.,Road Damage,Road Damage,0.9984,category
+الحفرة اللي عند مدخل الشارع كبرت وبقت بتخبط في العربية كل مرة نعدي.,Road Damage,Road Damage,0.9602,category
+الرصف اتشال من جنب الرصيف من فترة وسابوا المكان تراب وحصى، ياريت يكملوا الشغل.,Road Damage,Road Damage,0.974,category
+فيه هبوط مفاجئ في نص الطريق والعربيات بتفاديه بالعافية، وخايفين يحصل تصادم.,Road Damage,Road Damage,0.9986,category
+جزء من الطريق انهار جنب مصرف والممر بقى ضيق جداً، ومفيش حواجز تحذر الناس.,Road Damage,Road Damage,0.8869,category
+الشارع محتاج تسوية بسيطة عند أول الحارة عشان المية مبتقفش بعد الغسيل.,Road Damage,Water Leakage,0.6378,category
+اللمبة اللي فوق مدخل العمارة اتحرقت ومحدش غيرها من أسبوع.,Street Lighting,Street Lighting,0.7055,category
+عمود النور عند موقف السرفيس بينور ويفصل كل شوية، والمنطقة بتبقى ضلمة.,Street Lighting,Street Lighting,1.0,category
+شارعنا كله تقريباً الإضاءة فيه ضعيفة، خصوصاً الجزء اللي بعد المسجد.,Street Lighting,Street Lighting,0.4182,category
+سلك كهربا مكشوف ومتدلي من عمود النور على ارتفاع قليل والناس بتعدي من تحته، لازم يتأمن فوراً.,Street Lighting,Street Lighting,0.9995,category
+فيه شرارة طالعة من صندوق توصيل عمود الإنارة ومعاها ريحة شياط، بلغنا ومفيش استجابة.,Street Lighting,Street Lighting,0.9965,category
+النور في الكشاف اللي عند أول الشارع ضعيف ومحتاج يتظبط بس.,Street Lighting,Street Lighting,0.9995,category
+إشارة اليمين عند التقاطع صوتها مش شغال للمشاة، ياريت تتراجع.,Traffic Signals,Traffic Signals,0.9997,category
+الإشارة بتفضل حمراء وقت طويل جداً حتى والطريق فاضي، وده عامل تكدس.,Traffic Signals,Traffic Signals,0.9898,category
+إشارة التقاطع بتفصل وترجع تشتغل من نفسها، والسواقين مش عارفين يتحركوا إمتى.,Traffic Signals,Traffic Signals,0.9997,category
+الإشارة عند مدخل المستشفى مطفية تماماً والعربيات داخلة في بعض، محتاجين مرور ينظم المكان حالاً.,Traffic Signals,Traffic Signals,0.9995,category
+الإشارتين في التقاطع بيدوا أخضر في نفس الوقت من اتجاهين متعارضين، وده خطر جداً.,Traffic Signals,Traffic Signals,0.9997,category
+زرار عبور المشاة مش بيستجيب من يومين، برجاء إصلاحه.,Traffic Signals,Traffic Signals,0.7959,category
+فيه نقطة مية بتنزل باستمرار من وصلة الماسورة عند الرصيف، حتى بعد ما نقفل المحبس.,Water Leakage,Water Leakage,0.9999,category
+ماسورة المياه اللي قدام البيت بتسرب وبتعمل بركة صغيرة طول اليوم.,Water Leakage,Water Leakage,0.9999,category
+المية طالعة من تحت الأسفلت وبتمشي في الشارع لحد آخر الحارة، واضح إن فيه كسر.,Water Leakage,Water Leakage,0.881,category
+ماسورة رئيسية انفجرت والمياه غمرت الشارع وبدأت تدخل المحلات، محتاجين طوارئ المياه فوراً.,Water Leakage,Water Leakage,1.0,category
+فيه اندفاع مياه قوي من ماسورة مكسورة جنب كابل كهربا مكشوف، الوضع خطر على المارة.,Water Leakage,Water Leakage,0.9766,category
+حنفية الحريق اللي على الرصيف بتنقط ومحتاجة صيانة، الموضوع بقاله فترة.,Water Leakage,Road Damage,0.6607,category
