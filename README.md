@@ -3,6 +3,10 @@
 **Developed by:** Abdulmunem Medhat  
 **Role:** AI & NLP Engineer  
 
+## License
+
+The source code and trained model weights in this repository are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Personal, educational, and research use is permitted. Commercial use is not permitted without a separate agreement with the copyright holder.
+
 ## Live Demo
 
 The service is deployed and running on Azure App Service. The interactive API docs (Swagger UI) list every endpoint, its request schema and a "Try it out" console, so the accuracy and latency numbers below can be checked against the live API: https://khidmaty-v10-test-2026-f6ehf8b2cyc9hybk.austriaeast-01.azurewebsites.net/docs
